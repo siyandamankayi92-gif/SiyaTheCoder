@@ -1,0 +1,5 @@
+# Replit Configuration File
+
+# The following configuration is for the deployment of the Replit application
+
+run = "python main.py"
